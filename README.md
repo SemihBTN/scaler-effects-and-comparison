@@ -42,6 +42,8 @@ Grafikteki 3 farklı veri yapısı ve ölçeklendiricilerin bu yapılara verdiğ
 
 ## 📊 Scaler Effects Graphical Analysis
 
+![Scaler Effects](scaler_effects.png)
+
 The visualization demonstrates how three fundamental scaling techniques (`StandardScaler`, `MinMaxScaler`, `RobustScaler`) respond to three distinct types of data distributions:
 
 ### 1. Normal Distribution (`normal_feature`)
